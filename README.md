@@ -5,4 +5,4 @@ APLIKASI SISTEM PEMINJAMAN BARANG CAMPING MENGGUNAKAN ANDROID STUDIO DI GARASI O
 **Kelompok 1**
 * Annisa Nuraenun Harahap (2430511072)
 * Siti Ainnur Rahmah (2430511050)
-* Muhammad Zulfachry (2430511050)
+* Muhammad Zulfachry (2430511051)
