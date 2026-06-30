@@ -7,9 +7,9 @@ APLIKASI SISTEM PEMINJAMAN BARANG CAMPING MENGGUNAKAN ANDROID STUDIO DI GARASI O
 * Siti Ainnur Rahmah (2430511050)
 * Muhammad Zulfachry (2430511051)
   
-## Fitur & Spesifikasi Proyek
+## Fitur Aplikasi
 
-Berikut adalah spesifikasi tugas yang telah diimplementasikan dalam aplikasi ini:
+Berikut adalah Fitur Aplikasi yang telah diimplementasikan dalam aplikasi ini:
 
 * *Sistem Otentikasi:* Fitur Login sederhana untuk hak akses antara Mode Pelanggan dan Mode Admin Toko (LoginActivty.kt).
 * *Manajemen Data (CRUD):* Proses tambah booking sewa (Create), cetak riwayat transaksi (Read), pemrosesan pengembalian barang dan denda (Update), serta penghapusan riwayat transaksi (Delete).
